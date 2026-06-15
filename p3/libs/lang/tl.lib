@@ -1,0 +1,138 @@
+msg006="Installer"
+msg008="Natapos na ang setup. Pwede ninyong baguhin ang mga settings gamit ang Firewall Settings app."
+msg018="Natapos na ang mga operasyon."
+finishmsg="$msg018"
+msg022="I-reboot para magkaroon ng effect."
+msg024="Matagumpay na na-enable ang repository."
+msg031="Ang inyong root filesystem ay hindi BTRFS."
+msg034="PAALALA: kailangan ninyo ng license key o dongle para magamit ang Studio version, na dapat bilhin sa Blackmagic Design."
+msg035="Kailangan dito na naka-install na muna ang Chaotic-AUR repository. Magpatuloy?"
+msg036="Natapos na ang installation. I-reboot para magkaroon ng effect ang mga pagbabago."
+rebootmsg="$msg036"
+msg040="Walang nahanap na Radeon GPU sa inyong system."
+msg043="Na-disable na ng inyong system ang Split Lock Mitigation."
+msg070="Kanselahin"
+cancelmsg="$msg070"
+msg073="Hindi valid na Operating System. Ito ay dapat lang i-execute sa openSUSE."
+msg077="Hindi compatible ang inyong operating system."
+incompatmsg="$msg077"
+msg135="Mga instructions para sa paggamit ng Pyenv ay bubuksan sa inyong web browser."
+msg136="Mga instructions para sa paggamit ng NVM ay bubuksan sa inyong web browser."
+msg146="Baka kailangan ng ilang karagdagang modules para sa inyong hardware. Bubuksan ang isang webpage na may mga instructions."
+msg174="Ang Toolbox ay AppImage at kailangan ng FUSE para gumana. Magpatuloy sa installation?"
+msg175="Na-cancel ng user ang operasyon."
+abortmsg="$msg175"
+msg208="Ito ay mag-e-enable ng preload, isang daemon na nag-l-load ng mga pinaka-ginagamit na binaries at libraries sa RAM para mapabilis ang pag-launch nila. HINDI INIREKOMENDA na gamitin ito sa mga system na may kulang sa 12GB RAM. Magpatuloy?"
+msg209="Linux Subsystem para sa Windows (LSW)"
+msg210="Ang mga KAYA nitong gawin:"
+msg211="- Magpatakbo ng common Windows applications"
+msg212="- Magpatakbo ng Adobe CC Suite"
+msg213="- Magpatakbo ng MS Office"
+msg214="- Gumawa ng virtualized Windows environment"
+msg215="Ang mga HINDI KAYA nitong gawin:"
+msg216="- Magpatakbo ng kahit anong games"
+msg217="Magpatuloy?"
+msg219="Kailangan ng Wayland session, at mukhang naka-X11 kayo. Hindi matutuloy ang Waydroid installation."
+msg220="Hindi btrfs ang filesystem, nilalaktawan..."
+msg228="Ang Preloading ay nangangailangan ng minimum na 16GB RAM."
+msg229="Piliin ang inyong device:"
+msg231="DaVinciBox (inirekomenda)"
+msg232="Native"
+msg234="Na-patch na ang system."
+msg251="Para magamit ang LSFG-VK, kakailanganin ninyo ng Lossless Scaling, proprietary software na dapat bilhin separately sa Steam."
+msg253="Ang PhotoGIMP ay patch para gawing mas mukhang Photoshop ang GIMP para sa mga nag-m-migrate mula dito o gusto ang UI nito. Gusto ninyo bang i-install ito?"
+msg254="Bubuksan ang window na may GIMP ng ilang segundo, dahil kailangan ng PhotoGIMP na ma-start up ito nang isang beses para gumana. Mag-c-close ito mag-isa pagkatapos at magpatuloy ang patch. HUWAG makipag-interact sa window na iyon sa panahong iyon!"
+msg255="Kailangan ninyong i-install muna ang GIMP para magamit ang PhotoGIMP. Pwede ninyo itong gawin sa Productivity menu."
+msg276="Naintindihan."
+msg277="Piliin ang mga versions na i-install"
+msg281="Walang gagawin."
+notdomsg="$msg281"
+msg282="Bubuksan na ngayon sa inyong browser ang documentation para sa paggamit ng Mise."
+msg283="Gusto ninyo bang i-install ang ARM translation capabilities ngayon?"
+msg284="Bubuksan na ngayon sa inyong browser ang mga instructions para makakuha ng Google Play certification, na kailangan para magamit ang Play Store."
+msg268="I-reboot at sundin ang on screen instructions para ma-import ang bagong key (MOK) sa Secure Boot ng inyong machine."
+msg256="Para sa GCN (RX4xx/5xx) at integrated GPUs"
+msg285="Naka-install na ang LucidGlyph. Gusto ninyo bang tanggalin ito sa inyong system?"
+msg286="Hindi compatible ang Power Optimizer sa CachyOS, na may sariling implementation ng power profiles. Nilalaktawan.."
+msg287="Bubuksan na ngayon sa inyong browser ang documentation para sa paggamit ng feature na ito."
+msg288="May naka-install na kayong $LT_PROGRAM. Gusto ninyo bang tanggalin ito?"
+rmmsg="$msg288"
+msg289="Natapos na ang mga operasyon. Pwede na ninyong gamitin ang 'realm' para sumali sa Active Directory domain, o mag-perform pa ng further configuration."
+msg290="Para sa RDNA at mas bagong mga GPU"
+msg291="Kinakailangan ng Starship ang isang Nerd Font na naka-install at naka-enable sa iyong terminal upang gumana nang maayos. Upang mag-install ng isa, maaari kang pumunta sa 'Utilities' -> 'Nerd Fonts'."
+msg292="Dapat mong i-install ang Docker muna sa mga sistema ng ostree. Maaari mong hanapin ito sa seksyon ng Mga Developer."
+msg293="/dev/kvm hindi natagpuan. Kailangan mong paganahin ang AMD SVM o Intel VT-x/VT-d sa BIOS bago mag-install ng LSW."
+msg294="Ang mga package na naka-install mula sa AUR ay maaaring hindi ligtas. Gamitin ang mga ito nang may pag-iingat!"
+msg295="Walang makikitang benepisyo sa paggamit ng gamemode sa mga sistema na may CPU ondemand scaling na naisakatuparan na. Magpatuloy pa rin?"
+msg296="I-install ang DAMX Suite (kumpleto)"
+msg297="I-install ang DAMX Suite (walang mga driver)"
+msg298="I-uninstall ang DAMX Suite"
+msg299="Muling i-install/i-update ang DAMX Suite (inirerekomenda para sa mga upgrade)"
+msg300="Suriin ang katayuan ng serbisyo"
+msg301="Maaari mo nang paganahin ang Secure Boot."
+msg302="Ang Setup Mode ay hindi pinagana. Mangyaring paganahin ang Setup Mode sa iyong mga setting ng UEFI at subukan muli."
+msg303="Ang Secure Boot ay pinagana na. Walang kinakailangang aksyon."
+msg304="Ang pagpapagana ng Secure Boot sa pamamagitan ng 'sbctl', ang pamamaraang ginagamit ng app na ito, ay maaaring sirain ang mga lumang device. Suriin kung may mga ulat ng mga isyu sa paggamit ng tool na ito sa iyong modelo ng motherboard bago magpatuloy."
+msg305="Ang pag-install na ito ay nangangailangan ng paru, isang katulong ng AUR, na available. Nais mo bang i-install ito ngayon?"
+nocl="Walang OpenCL na nahanap. Mangyaring i-install ang ROCm, RustiCL o Intel's Compute Runtime mula sa Drivers menu ayon sa iyong GPU model."
+
+gdrive_guide_text="1. I-ACCESS ANG GOOGLE CLOUD CONSOLE:
+   → Pumunta sa console.cloud.google.com at mag-sign in gamit ang iyong Google account
+
+2. LUMIKHA NG BAGONG PROJECT:
+   → Sa itaas na kaliwang sulok, i-click ang Project dropdown at pumili ng \"Bagong Project\"
+   → Bigyan ito ng pangalan (hal. \"RcloneDrive\") at i-click ang \"Lumikha\"
+   → Maghintay at tiyakin na ito ay napili
+
+3. I-ENABLE ANG GOOGLE DRIVE API:
+   → Sa kaliwang sidebar, pumunta sa \"APIs and Services\" > \"Library\"
+   → Maghanap ng \"Google Drive API\" at i-click ito
+   → I-click ang asul na \"Enable\" na pindot
+
+4. I-CONFIGURE ANG OAUTH CONSENT SCREEN:
+   → Sa kaliwang menu, pumunta sa \"APIs and Services\" > \"OAuth Consent Screen\"
+   → Pumili ng User Type: \"External\" (para sa @gmail.com) o \"Internal\" (para sa Workspace)
+   → Punan ang mga kinakailangang field:
+     • Pangalan ng App: \"RcloneApp\" (o iyong pagpili)
+     • Email ng User Support: Ang iyong email
+     • Developer Contact: Ang iyong email
+   → I-click ang \"I-save at Magpatuloy\" (Lumikha ang Scope screen)
+   → Sa \"Test Users\" screen: i-click ang \"+ Magdagdag ng Users\" at idagdag ang iyong Google Drive email
+   → I-click ang \"I-save at Magpatuloy\"
+
+5. LUMIKHA NG MGA CREDENTIALS:
+   → Sa kaliwang menu, i-click ang \"Credentials\"
+   → I-click ang \"+ Lumikha ng Credentials\" at pumili ng \"OAuth Client ID\"
+   → Pumili ng \"Desktop application\" bilang Application Type
+   → Bigyan ito ng pangalan at i-click ang \"Lumikha\"
+
+6. I-SAVE ANG MGA SUSI:
+   → Ang isang dialog ay nagpapakita ng iyong \"Client ID\" at \"Client Secret\"
+   → Ihanda ang mga ito para sa susunod na hakbang!
+
+I-click ang \"OK\" sa lahat ng mga hakbang sa itaas upang magpatuloy."
+odrive_guide_text="
+MGA INSTRUCTION PARA SA ONEDRIVE PERSONAL
+
+1. Mag-register ng App Name para sa CLIENT ID
+   → Buksan ang https://portal.azure.com/?quickstart=true#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview at pagkatapos sa Add menu, i-click ang App registration.
+      • Kung hindi pa kayo lumikha ng Azure account, ipapaalala sa inyo. Libre ito, ngunit kailangan ninyong magbigay ng phone number, address, at credit card para sa identity verification.
+
+   → Magpasok ng pangalan para sa inyong 'app', pumili ng account type Accounts in any organizational directory (Any Azure AD directory - Multitenant) at personal Microsoft accounts (hal. Skype, Xbox)
+   → Piliin ang Web sa Redirect URI, pagkatapos i-type (huwag kopyahin at i-paste) http://localhost:53682/ at i-click ang Register. Kopyahin at panatilihin ang Application (client) ID sa ilalim ng app name.
+
+2. Kunin ang account SECRET
+   → Sa Manage, pumili ng Certificates & secrets, i-click ang New client secret. Magpasok ng description (pwedeng kahit ano) at i-set ang Expires sa 24 months. 
+   → Kopyahin at panatilihin ang secret Value na iyon (hindi ninyo makikita ang value na ito pagkatapos).
+
+3. Final preparations
+   → Sa Manage, pumili ng API permissions, i-click ang Add a permission at pumili ng Microsoft Graph pagkatapos ay pumili ng delegated permissions.
+   → Maghanap at pumili ng mga sumusunod na permissions: Files.Read, Files.ReadWrite, Files.Read.All, Files.ReadWrite.All, offline_access, User.Read at Sites.Read.All. Pagkatapos ng selection ay i-click ang Add permissions sa ibaba.
+
+Pagkatapos ninyong makumpleto ang mga hakbang na ito, i-click ang OK para magpatuloy."
+sysup_starting="-------- BUONG SISTEMA NG PANGANGAILANGAN NAGSIMULA --------"
+sysup_completed="Paglilinis at pag-update ay nakumpleto."
+sysup_rebootreq="Paglilinis at pag-update ay nakumpleto. Kailangan ng pag-reboot para sa pag-update na maging epektibo."
+sysup_available="Ang pag-update ng release ay available. I-update na ngayon? (Kung hindi kayo pipili, ang regular na system update lamang ay isasagawa.)"
+zswapmsg="ZSWAP is now enabled. Create a swap file or partition."
+msgostreepending="A system update is pending. Please reboot your system and run this script again to complete the installation."

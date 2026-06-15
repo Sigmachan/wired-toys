@@ -1,0 +1,139 @@
+msg006="Instaluesi"
+msg008="Konfigurimi përfundoi. Mund të ndryshoni cilësimet duke përdorur aplikimin Firewall Settings."
+msg018="Operacionet përfunduan."
+finishmsg="$msg018"
+msg022="Rinisni për të hyrë në fuqi."
+msg024="Depoja u aktivizua me sukses."
+msg031="Sistemi juaj i skedarëve rrënjë nuk është BTRFS."
+msg034="KUJTESË: për të përdorur versionin Studio, do t'ju duhet një çelës licence ose dongle, i cili duhet të blihet nga Blackmagic Design."
+msg035="Kjo kërkon instalimin paraprak të depos Chaotic-AUR. Vazhdo?"
+msg036="Instalimi përfundoi. Rinisni për të hyrë në fuqi ndryshimet."
+rebootmsg="$msg036"
+msg040="Nuk u gjet Radeon GPU në sistemin tuaj."
+msg043="Sistemi juaj tashmë ka çaktivizuar Split Lock Mitigation."
+msg070="Anulo"
+cancelmsg="$msg070"
+msg073="Sistem operativ i pavlefshëm. Kjo duhet të ekzekutohet vetëm në openSUSE."
+msg077="Sistemi juaj operativ nuk është i përputhshëm."
+incompatmsg="$msg077"
+msg135="Udhëzimet për përdorimin e Pyenv do të hapen në shfletuesin tuaj të internetit."
+msg136="Udhëzimet për përdorimin e NVM do të hapen në shfletuesin tuaj të internetit."
+msg146="Hardueri juaj mund të kërkojë disa module shtesë. Faqja e internetit me udhëzime do të hapet."
+msg174="Toolbox është një AppImage dhe kërkon FUSE për të punuar. Vazhdo instalimin?"
+msg175="Operacioni u anulua nga përdoruesi."
+abortmsg="$msg175"
+msg208="Kjo do të aktivizojë preload, një daemon që ngarkon skedarët binarë dhe libraritë më të përdorura në RAM për t'i nisur ato më shpejt. NUK REKOMANDOhet të përdoret në sisteme me më pak se 12GB RAM. Vazhdo?"
+msg209="Nën-sistemi Linux për Windows (LSW)"
+msg210="Çfarë MUND të bëjë:"
+msg211="- Drejto aplikime të zakonshme Windows"
+msg212="- Drejto Adobe CC Suite"
+msg213="- Drejto MS Office"
+msg214="- Krijoni një mjedis virtualizuar Windows"
+msg215="Çfarë NUK MUND të bëjë:"
+msg216="- Drejto ndonjë lojë"
+msg217="Vazhdo?"
+msg219="Kërkohet një sesion Wayland dhe duket se jeni në X11. Instalimi i Waydroid do të anashkalohet."
+msg220="Sistemi i skedarëve nuk është btrfs, anashkalon..."
+msg228="Preloading kërkon të paktën 16GB RAM."
+msg229="Zgjidhni pajisjen tuaj:"
+msg231="DaVinciBox (rekomandohet)"
+msg232="Native"
+msg234="Sistemi tashmë është riparuar."
+msg251="Për të përdorur LSFG-VK, do t'ju duhet Lossless Scaling, një software pronësor i blerë veçmas nga Steam."
+msg253="PhotoGIMP është një patch që e bën GIMP të ngjashëm me Photoshop për ata që migrojnë nga ai ose që u pëlqen UI-ja e tij. Dëshironi ta instaloni?"
+msg254="Një dritare me GIMP do të hapet për disa sekonda, sepse PhotoGIMP kërkon të niset një herë për të punuar. Pastaj do të mbyllet vetë dhe do të vazhdojë patch-in. MOS ndërveproni me të gjatë asaj kohe!"
+msg255="Për të përdorur PhotoGIMP, së pari duhet të instaloni GIMP. Mund ta bëni këtë nga menyja Productivity."
+msg276="E kuptova."
+msg277="Zgjidhni versionet për të instaluar"
+msg281="Asgjë për të bërë."
+notdomsg="$msg281"
+msg282="Dokumentacioni për përdorimin e Mise do të hapet në shfletuesin tuaj tani."
+msg283="Dëshironi të instaloni aftësitë e përkthimit ARM tani?"
+msg284="Udhëzimet për marrjen e certifikatës Google Play, të nevojshme për përdorimin e Play Store, do të hapen në shfletuesin tuaj të internetit tani."
+msg268="Rinisni dhe ndiqni udhëzimet në ekran për të importuar çelësin e ri (MOK) në Secure Boot të makinës suaj."
+msg256="Për GCN (RX4xx/5xx) dhe GPU të integruar"
+msg285="LucidGlyph tashmë është instaluar. Dëshironi ta hiqni nga sistemi juaj?"
+msg286="Power Optimizer nuk është i përputhshëm me CachyOS, i cili ka zbatimin e vet të profileve të energjisë. Anashkalon.."
+msg287="Dokumentacioni për përdorimin e këtij funksioni do të hapet në shfletuesin tuaj tani."
+msg288="Ju tashmë keni $LT_PROGRAM të instaluar. Dëshironi ta hiqni?"
+rmmsg="$msg288"
+msg289="Operacionet përfunduan. Tani mund të përdorni 'realm' për t'u bashkuar me domenin Active Directory ose për të kryer konfigurimin shtesë."
+msg290="Për RDNA dhe GPU më të reja"
+msg291="Starship kërkon një Nerd Font të instaluar dhe aktivizuar në terminalin tuaj për të punuar si duhet. Për të instaluar një, mund të shkoni te 'Utilities' -> 'Nerd Fonts'."
+msg292="Ju duhet të instaloni Docker së pari në sistemet ostree. Mund ta gjeni në seksionin Developers."
+msg293="/dev/kvm nuk u gjet. Aktivizoni AMD SVM ose Intel VT-x/VT-d në BIOS përpara instalimit të LSW."
+msg294="Paketat e instaluara nga AUR mund të mos jenë të sigurta. Përdorini me kujdes!"
+msg295="Nuk ka përfitime të prekshme duke përdorur gamemode në sistemet me CPU ondemand scaling të aplikuar tashmë. Të vazhdohet gjithsesi?"
+msg296="Instalo DAMX Suite (të plotë)"
+msg297="Instalo DAMX Suite (pa drajverë)"
+msg298="Çinstalo DAMX Suite"
+msg299="Riinstalo/përditëso DAMX Suite (rekomandohet për përmirësime)"
+msg300="Kontrollo statusin e shërbimit"
+msg301="Tani mund të aktivizoni Secure Boot."
+msg302="Modaliteti i konfigurimit nuk është i aktivizuar. Ju lutemi aktivizoni modalitetin e konfigurimit në cilësimet tuaja UEFI dhe provoni përsëri."
+msg303="Secure Boot është tashmë i aktivizuar. Nuk nevojitet asnjë veprim."
+msg304="Aktivizimi i Secure Boot përmes 'sbctl', metoda e përdorur nga ky aplikacion, mund të dëmtojë pajisjet e vjetra. Kontrolloni nëse ka ndonjë raport problemesh duke përdorur këtë mjet me modelin e motherboard-it tuaj përpara se të vazhdoni."
+msg305="Ky instalim kërkon që paru, një ndihmës AUR, të jetë i disponueshëm. A dëshironi ta instaloni tani?"
+nocl="OpenCL nuk u zbulua. Ju lutemi instaloni ROCm, RustiCL ose Intel's Compute Runtime nga menyja e Drivers sipas modelit tuaj të GPU-s."
+
+odrive_guide_text="
+UDHËZIME PËR ONEDRIVE PERSONAL
+
+1. Regjistro emrin e aplikacionit për CLIENT ID
+   → Hapni https://portal.azure.com/?quickstart=true#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview dhe pastaj në menynë Shto, klikoni në Regjistrim aplikacioni.
+      • Nëse nuk keni krijuar një llogari Azure, do të ju kërkohet. Është falas, por duhet të jepni një numër telefoni, adresë dhe kartë krediti për verifikimin e identitetit.
+
+   → Shkruani një emër për "aplikacionin" tuaj, zgjidhni llojin e llogarisë Llogarit në çdo direktori organizativo (Çdo drejtori Azure AD - Multitenant) dhe llogarit personal Microsoft (p.sh. Skype, Xbox)
+   → Zgjidhni Web në Redirigjo URI, pastaj shkruani (mos kopjoje dhe mos ngjite) http://localhost:53682/ dhe klikoni Regjistro. Kopjoje dhe ruaj Identifikimin e Aplikacionit (klient) nën emrin e aplikacionit.
+
+2. Merrni SEKRETIN e llogarisë
+   → Nën Menaxhim, zgjidhni Sertifikatat dhe Sekretet, klikoni Sekreti i ri i klientit. Shkruani një përshkrim (mund të jetë çdo gjë) dhe vendosni Skadimin në 24 muaj.
+   → Kopjoje dhe ruaj këtë vlerë sekrete (nuk do të jesh në gjendje ta shikosh këtë vlerë më vonë).
+
+3. Përgatitje përfundimtare
+   → Nën Menaxhim, zgjidhni Lejet e API, klikoni Shto lejen dhe zgjidhni Microsoft Graph, pastaj zgjidhni lejet e deleguara.
+   → Kërko dhe zgjidh këto leje: Files.Read, Files.ReadWrite, Files.Read.All, Files.ReadWrite.All, offline_access, User.Read dhe Sites.Read.All. Pasi të jenë zgjedhur, klikoni Shto lejet në fund.
+
+Pas përfundimit të këtyre hapave, klikoni OK për të vazhduar."
+
+gdrive_guide_text="1. HYRJA NË KONSOLËN E GOOGLE CLOUD:
+   → Shkoni në console.cloud.google.com dhe hiqni në llogari tuaj Google
+
+2. KRIJONI NJË PROJEKT TË RI:
+   → Në këndin e sipërm majtas, klikoni në menynë rënëse të Projektit dhe zgjidhni \"Projekt i ri\"
+   → Jepini një emër (psh. \"RcloneDrive\") dhe klikoni \"Krijo\"
+   → Prisni dhe sigurohuni se është zgjedhur
+
+3. AKTIVIZONI GOOGLE DRIVE API:
+   → Në shiritin anësor të majtë, shkoni në \"API-t dhe shërbimet\" > \"Biblioteka\"
+   → Kërkoni për \"Google Drive API\" dhe klikoni mbi të
+   → Klikoni butonin blu \"Aktivizo\"
+
+4. KONFIGURONI EKRANIN E MIRATIMIT OAUTH:
+   → Në menynë e majtë, shkoni në \"API-t dhe shërbimet\" > \"Ekrani i miratimit OAUTH\"
+   → Zgjidhni Lloji i përdoruesit: \"Eksternal\" (për @gmail.com) ose \"Intern\" (për Workspace)
+   → Plotësoni fushat e kërkuara:
+     • Emri i aplikacionit: \"RcloneApp\" (ose zgjedhja juaj)
+     • Email për mbështetjen e përdoruesit: Email-i juaj
+     • Kontakti i zhvilluesit: Email-i juaj
+   → Klikoni \"Ruaj dhe vazhdo\" (anashkaloni ekranin e vëllimit)
+   → Në ekranin \"Përdoruesit e testit\": klikoni \"+ Shtoni përdoruesit\" dhe shtoni email-in tuaj të Google Drive
+   → Klikoni \"Ruaj dhe vazhdo\"
+
+5. KRIJONI KREDENCIALE:
+   → Në menynë e majtë, klikoni \"Kredenciale\"
+   → Klikoni \"+ Krijo kredenciale\" dhe zgjidhni \"ID klienti OAuth\"
+   → Zgjidhni \"Aplikacioni desktop\" si lloj aplikacioni
+   → Jepini një emër dhe klikoni \"Krijo\"
+
+6. RUAJ ÇELËSAT:
+   → Një dritare do të shfaqë \"Identifikimin e klientit\" tuaj dhe \"Client Secret\"
+   → Mbajini ata gati për hapin tjetër!
+
+Në të gjithë hapat e mësipërm, klikoni \"OK\" për të vazhduar."
+sysup_starting="-------- PËRDITËSIM I PLOTË I SISTEMIT FILLUAR --------"
+sysup_completed="Pastrimi dhe përditësimi u përfunduan."
+sysup_rebootreq="Pastrimi dhe përditësimi u përfunduan. Kërkohet rilindja për të zënë fuqi përditësimi."
+sysup_available="Përditësim i lëshimit është i disponueshëm. Përditëso tani? (Nëse nuk zgjidhni, do të kryhet vetëm një përditësim i zakonshëm i sistemit.)"
+zswapmsg="ZSWAP është tani i aktivizuar. Duhet të krijoni një skedar ose ndarje shkëmbimi."
+msgostreepending="Përditësimi i sistemit është në pritje. Ju lutemi ristartuani sistemin tuaj dhe ekzekutoni këtë skript përsëri për të përfunduar instalimin."

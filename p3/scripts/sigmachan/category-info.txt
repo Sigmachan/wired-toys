@@ -1,0 +1,2 @@
+ICON: optimizer.svg
+description: Sigmachan's own COSMIC, HDR & gaming stack — one-click

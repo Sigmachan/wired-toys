@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Wired Toys
+GenericName=System Toolbox
+Type=Application
+Exec=/usr/bin/wired-toys
+Terminal=false
+Icon=wired-toys
+Comment=One-click drivers, maintenance and gaming tools for Arch & CachyOS
+NoDisplay=false
+Categories=System;Settings;Utility;
+Keywords=drivers;maintenance;snapshot;mirrors;gaming;hdr;cachyos;
+StartupNotify=true
+StartupWMClass=linuxtoys.py

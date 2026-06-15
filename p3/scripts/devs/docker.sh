@@ -1,0 +1,82 @@
+#!/bin/bash
+# name: Docker
+# version: 1.0
+# description: docker_desc
+# icon: docker.svg
+# nocontainer
+# reboot: yes
+# compat: !ublue
+# systemd: yes
+
+# --- Start of the script code ---
+source "$SCRIPT_DIR/libs/linuxtoys.lib"
+# functions
+docker_in () { # install docker
+    prep_tmp
+    if is_ubuntu; then
+        pkg_remove docker.io docker-compose docker-compose-v2 docker-doc podman-docker
+        sudo apt install -y ca-certificates
+        sudo install -m 0755 -d /etc/apt/keyrings
+        sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+        sudo chmod a+r /etc/apt/keyrings/docker.asc
+        { [ -n "$UBUNTU_CODENAME" ] && UBUCODENAME="$UBUNTU_CODENAME"; }
+        { ([ "$VERSION_CODENAME" = "noble" ] || [ "$VERSION_CODENAME" = "resolute" ]) && UBUCODENAME="$VERSION_CODENAME"; }
+        echo \
+            "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+            $(. /etc/os-release && echo "${UBUCODENAME:-noble}") stable" | \
+            sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+        sudo apt update
+    elif is_debian; then
+        pkg_remove docker.io docker-compose docker-doc podman-docker
+        { [ "$VERSION_CODENAME" != "trixie" ] && [ "$VERSION_CODENAME" != "bookworm" ]; } && DEB_CODENAME="trixie" || DEB_CODENAME="$VERSION_CODENAME"
+        sudo apt install -y ca-certificates # should not be declared as its removal may break the OS
+        sudo install -m 0755 -d /etc/apt/keyrings
+        sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+        sudo chmod a+r /etc/apt/keyrings/docker.asc
+        sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
+Types: deb
+URIs: https://download.docker.com/linux/debian
+Suites: $(. /etc/os-release && echo "${DEB_CODENAME}")
+Components: stable
+Architectures: $(dpkg --print-architecture)
+Signed-By: /etc/apt/keyrings/docker.asc
+EOF
+        sudo apt update
+    elif is_fedora || is_ostree || is_rhel; then
+        if command -v rpm-ostree &> /dev/null; then
+            pkg_remove docker docker-client docker-client-latest docker-common docker-latest docker-latest-logrotate docker-logrotate docker-selinux docker-engine-selinux docker-engine
+            curl -O https://download.docker.com/linux/fedora/docker-ce.repo
+            sudo install -o 0 -g 0 -m644 docker-ce.repo /etc/yum.repos.d/docker-ce.repo
+            pkg_install podman-compose # podman-compose is needed for rootless mode with ostree. the reasons for this are unknown, but without this it won't work at all.
+        else
+            { is_rhel && pkg_remove docker docker-client docker-client-latest docker-common docker-latest docker-latest-logrotate docker-logrotate docker-engine; } || pkg_remove docker docker-client docker-client-latest docker-common docker-latest docker-latest-logrotate docker-logrotate docker-selinux docker-engine-selinux docker-engine
+            sudo dnf -y install dnf-plugins-core # should not be declared as its removal may break the OS
+            # Check dnf version to use appropriate config-manager syntax
+            local dnf_version=$(rpm -qi dnf | grep "^Version" | awk '{print $3}')
+            local dnf_major=$(echo "$dnf_version" | cut -d. -f1)
+            { [ "$dnf_major" -lt 5 ] && sudo dnf config-manager --add-repo https://download.docker.com/linux/rhel/docker-ce.repo; } || sudo dnf config-manager addrepo --from-repofile=https://download.docker.com/linux/fedora/docker-ce.repo
+        fi
+    fi
+    { ( is_arch || is_cachy || is_suse || is_solus ) && pkg_install docker docker-compose; } || pkg_install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+    # fix for ostree & ensure everything is set up correctly with docker
+    if command -v rpm-ostree &> /dev/null; then
+        sudo su -c 'echo "$(getent group docker)" >> /etc/group'
+        sudo_rq # request another sudo to continue as it will be lost after su
+    fi
+    # Ensure docker group exists before adding users (can be missing on some setups)
+    if ! getent group docker >/dev/null 2>&1; then
+        sudo groupadd docker
+    fi
+    # enable rootless
+    sudo usermod -aG docker $USER
+    # enable services
+    sysd_enable docker
+    sysd_enable docker.socket
+}
+
+if [[ "$DISABLE_ZENITY" == "1" ]] || zenity --question --title "Docker" --text "This will install Docker Engine. Proceed?" --width 360 --height 300; then
+    sudo_rq
+    docker_in
+    zeninf "Setup complete. You may install Portainer CE to manage Docker after rebooting."
+    exit 0
+fi

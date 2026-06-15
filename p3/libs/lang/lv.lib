@@ -1,0 +1,139 @@
+msg006="Instalētājs"
+msg008="Konfigurācija pabeigta. Varat mainīt iestatījumus, izmantojot Firewall Settings lietotni."
+msg018="Darbības pabeigtas."
+finishmsg="$msg018"
+msg022="Pārstartējiet, lai stātos spēkā."
+msg024="Repozitorijs veiksmīgi aktivizēts."
+msg031="Jūsu saknes failu sistēma nav BTRFS."
+msg034="ATGĀDINĀJUMS: lai izmantotu Studio versiju, jums būs nepieciešama licences atslēga vai dongle, kas jāiegādājas no Blackmagic Design."
+msg035="Tam nepieciešama Chaotic-AUR repozitorija iepriekšēja instalēšana. Turpināt?"
+msg036="Instalācija pabeigta. Pārstartējiet, lai stātos spēkā izmaiņas."
+rebootmsg="$msg036"
+msg040="Jūsu sistēmā nav atrasts Radeon GPU."
+msg043="Jūsu sistēma jau ir atspējojusi Split Lock Mitigation."
+msg070="Atcelt"
+cancelmsg="$msg070"
+msg073="Nepareiza operētājsistēma. Tam jādarbojas tikai openSUSE."
+msg077="Jūsu operētājsistēma nav saderīga."
+incompatmsg="$msg077"
+msg135="Pyenv lietošanas instrukcijas tiks atvērtas jūsu tīmekļa pārlūkprogrammā."
+msg136="NVM lietošanas instrukcijas tiks atvērtas jūsu tīmekļa pārlūkprogrammā."
+msg146="Jūsu aparatūrai var būt nepieciešami daži papildu moduļi. Tīmekļa lapa ar instrukcijām tiks atvērta."
+msg174="Toolbox ir AppImage un tai nepieciešams FUSE, lai darbotos. Turpināt instalāciju?"
+msg175="Darbība tika atcelta lietotāja."
+abortmsg="$msg175"
+msg208="Tas ieslēgs preload, dēmonu, kas ielādē visbiežāk izmantotos bināros failus un bibliotēkas RAM, lai tos varētu ātrāk palaist. NAV IESAKĀMS lietot sistēmās ar mazāk nekā 12GB RAM. Turpināt?"
+msg209="Linux apakšsistēma Windows (LSW)"
+msg210="Ko tā VAR darīt:"
+msg211="- Palaist parasto Windows lietotnes"
+msg212="- Palaist Adobe CC Suite"
+msg213="- Palaist MS Office"
+msg214="- Izveidot virtualizētu Windows vidi"
+msg215="Ko tā NEVAR darīt:"
+msg216="- Palaist jebkādas spēles"
+msg217="Turpināt?"
+msg219="Nepieciešama Wayland sesija un šķiet, ka esat X11. Waydroid instalācija tiks izlaista."
+msg220="Failu sistēma nav btrfs, izlaiž..."
+msg228="Preloading nepieciešami vismaz 16GB RAM."
+msg229="Izvēlieties savu ierīci:"
+msg231="DaVinciBox (ieteicams)"
+msg232="Native"
+msg234="Sistēma jau ir ielāpota."
+msg251="Lai izmantotu LSFG-VK, jums būs nepieciešams Lossless Scaling, īpašumprogrammatūra, kas iegādāta atsevišķi no Steam."
+msg253="PhotoGIMP ir ielāps, kas padara GIMP līdzīgu Photoshop tiem, kas migrē no tā vai kuriem patīk tā UI. Vai vēlaties to instalēt?"
+msg254="Logs ar GIMP atvērsies uz dažām sekundēm, jo PhotoGIMP nepieciešams vienreiz palaist, lai darbotos. Pēc tam tas pats aizvērsies un turpinās ielāpošanu. NEIEDARBINIES ar to šajā laikā!"
+msg255="Lai izmantotu PhotoGIMP, vispirms jāinstalē GIMP. To var izdarīt no Productivity izvēlnes."
+msg276="Sapratu."
+msg277="Izvēlieties instalējamās versijas"
+msg281="Nav ko darīt."
+notdomsg="$msg281"
+msg282="Mise lietošanas dokumentācija tagad tiks atvērta jūsu pārlūkprogrammā."
+msg283="Vai vēlaties tagad instalēt ARM tulkošanas iespējas?"
+msg284="Instrukcijas Google Play sertifikāta iegūšanai, kas nepieciešams Play Store lietošanai, tagad tiks atvērtas jūsu tīmekļa pārlūkprogrammā."
+msg268="Pārstartējiet un sekojiet ekrāna instrukcijām, lai importētu jauno atslēgu (MOK) savas mašīnas Secure Boot."
+msg256="GCN (RX4xx/5xx) un integrētiem GPU"
+msg285="LucidGlyph jau ir instalēts. Vai vēlaties to noņemt no savas sistēmas?"
+msg286="Power Optimizer nav saderīgs ar CachyOS, kam ir sava power profiles ieviešana. Izlaiž.."
+msg287="Šīs funkcijas lietošanas dokumentācija tagad tiks atvērta jūsu pārlūkprogrammā."
+msg288="Jums jau ir instalēts $LT_PROGRAM. Vai vēlaties to noņemt?"
+rmmsg="$msg288"
+msg289="Darbības pabeigtas. Tagad varat izmantot 'realm', lai pievienotos Active Directory domēnam vai veiktu papildu konfigurāciju."
+msg290="RDNA un jaunākiem GPU"
+msg291="Starship nepieciešams Nerd Font instalēts un aktivizēts jūsu terminālī, lai pareizi darbotos. Lai instalētu vienu, varat doties uz 'Utilities' -> 'Nerd Fonts'."
+msg292="Vispirms jāinstalē Docker ostree sistēmās. To var atrast Developers sadaļā."
+msg293="/dev/kvm nav atrasts. Pirms LSW instalēšanas iespējojiet AMD SVM vai Intel VT-x/VT-d BIOS."
+msg294="Pakotnes, kas instalētas no AUR, var nebūt drošas. Izmantojiet tās piesardzīgi!"
+msg295="Nav nekādu taustāmu ieguvumu, lietojot gamemode sistēmās ar jau pielietotu CPU ondemand scaling. Tomēr turpināt?"
+msg296="Instalēt DAMX Suite (pilns)"
+msg297="Instalēt DAMX Suite (bez draiveru)"
+msg298="Atinstalēt DAMX Suite"
+msg299="Pārinstalēt/atjaunināt DAMX Suite (ieteicams jauninājumiem)"
+msg300="Pārbaudīt pakalpojuma statusu"
+msg301="Tagad varat iespējot drošo sāknēšanu."
+msg302="Iestatīšanas režīms nav iespējots. Lūdzu, iespējojiet iestatīšanas režīmu UEFI iestatījumos un mēģiniet vēlreiz."
+msg303="Droša sāknēšana jau ir iespējota. Nav nepieciešama darbība."
+msg304="Drošās sāknēšanas iespējošana, izmantojot 'sbctl', šīs lietotnes izmantoto metodi, var sabojāt vecākas ierīces. Pirms turpināt, pārbaudiet, vai ir ziņojumi par problēmām, izmantojot šo rīku ar jūsu mātesplates modeli."
+msg305="Šai instalācijai ir nepieciešams paru, AUR palīgs. Vai vēlaties to instalēt tūlīt?"
+nocl="OpenCL nav atrasts. Lūdzu, instalējiet ROCm, RustiCL vai Intel's Compute Runtime no Drivers izvēlnes saskaņā ar jūsu GPU modeli."
+
+odrive_guide_text="
+INSTRUKCIJAS ONEDRIVE PERSONĪGO
+
+1. Reģistrējiet lietotnes nosaukumu CLIENT ID
+   → Atveriet https://portal.azure.com/?quickstart=true#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview un pēc tam izvēlnē Add noklikšķiniet uz App registration.
+      • Ja neesat izveidojis Azure kontu, jums tiks prasīts to izdarīt. Tas ir bezmaksas, taču jums jāsniedz tālruņa numurs, adrese un kredītkarte identitātes pārbaudei.
+
+   → Ievadiet jūsu lietotnes nosaukumu, atlasiet konta tipu Conti jebkurā organizācijas direktorijā (Jebkurš Azure AD katalogs - Multitenant) un personīgos Microsoft kontus (piemēram, Skype, Xbox)
+   → Atlasiet Web pāradresēšanas URI, pēc tam ierakstiet (ne kopējiet un ielīmējiet) http://localhost:53682/ un noklikšķiniet uz Register. Kopējiet un saglabājiet lietotnes (klienta) ID zem lietotnes nosaukuma.
+
+2. Iegūstiet konta NOSLĒPUMU
+   → Pārvaldībā atlasiet Sertifikāti un noslēpumi, noklikšķiniet uz Jauns klienta noslēpums. Ievadiet aprakstu (var būt jebkas) un iestatiet Beigu datums uz 24 mēnešiem.
+   → Kopējiet un saglabājiet šo noslēpuma vērtību (jūs nevarēsiet redzēt šo vērtību vēlāk).
+
+3. Pēdējie sagatavošanas
+   → Pārvaldībā atlasiet API atļaujas, noklikšķiniet uz Pievienot atļauju un atlasiet Microsoft Graph, pēc tam atlasiet deleģētās atļaujas.
+   → Meklējiet un atlasiet šādas atļaujas: Files.Read, Files.ReadWrite, Files.Read.All, Files.ReadWrite.All, offline_access, User.Read un Sites.Read.All. Atlasot noklikšķiniet uz Pievienot atļaujas apakšā.
+
+Pabeidzot šīs darbības, noriet uz Labi, lai turpinātu."
+
+gdrive_guide_text="1. PIEKĻŪSTIET GOOGLE CLOUD KONSOLEI:
+   → Dodieties uz console.cloud.google.com un pierakstieties ar savu Google kontu
+
+2. IZVEIDOJIET JAUNU PROJEKTU:
+   → Kreisajā augšējā stūrī noklikšķiniet uz projekta nolaižamā izvēlne un atlasiet \"Jauns projekts\"
+   → Norādiet nosaukumu (piem., \"RcloneDrive\") un noklikšķiniet uz \"Izveidot\"
+   → Uzgaidiet un nodrošiniet, ka tas ir atlasīts
+
+3. IESPĒJOJIET GOOGLE DRIVE API:
+   → Kreisajā sānjoslā dodieties uz \"API un pakalpojumi\" > \"Bibliotēka\"
+   → Meklējiet \"Google Drive API\" un noklikšķiniet uz tā
+   → Noklikšķiniet uz zilā pogas \"Iespējot\"
+
+4. KONFIGURĒJIET OAUTH PIEKRIŠANAS EKRĀNU:
+   → Kreisajā izvēlnē dodieties uz \"API un pakalpojumi\" > \"OAuth piekrišanas ekrāns\"
+   → Atlasiet Lietotāja tipu: \"Ārējs\" (@gmail.com gadījumā) vai \"Iekšējs\" (Workspace gadījumā)
+   → Aizpildiet nepieciešamos laukus:
+     • Lietotnes nosaukums: \"RcloneApp\" (vai jūsu izvēle)
+     • Lietotāja atbalsta e-pasts: Jūsu e-pasts
+     • Izstrādātāja kontakts: Jūsu e-pasts
+   → Noklikšķiniet uz \"Saglabāt un turpināt\" (pārlēciet Tvēruma ekrānu, vienkārši atkal noklikšķiniet)
+   → \"Testa lietotāji\" ekrānā noklikšķiniet uz \"+ Pievienot lietotājus\" un pievienojiet savu Google Drive e-pastu
+   → Noklikšķiniet uz \"Saglabāt un turpināt\"
+
+5. IZVEIDOJIET AKREDITĀCIJAS:
+   → Kreisajā izvēlnē noklikšķiniet uz \"Akreditācijas\"
+   → Noklikšķiniet uz \"+ Izveidot akreditācijas\" un atlasiet \"OAuth klienta ID\"
+   → Atlasiet \"Darbvirsmas lietotne\" kā Lietotnes tipu
+   → Norādiet nosaukumu un noklikšķiniet uz \"Izveidot\"
+
+6. SAGLABĀJIET ATSLĒGAS:
+   → Logā tiks parādīts jūsu \"Klienta ID\" un \"Klienta noslēpums\"
+   → Turiet tos gatavus nākamajam solim!
+
+Visuos iepriekš minētos posmos noklikšķiniet uz \"Labi\", lai turpinātu."
+sysup_starting="-------- PILNĪGS SISTĒMAS ATJAUNINĀJUMS SĀCIES --------"
+sysup_completed="Tīrīšana un atjauninājums pabeigts."
+sysup_rebootreq="Tīrīšana un atjauninājums pabeigts. Lai atjauninājums stātos spēkā, nepieciešama pārstartēšana."
+sysup_available="Laidienā pieejama atjauninājuma versija. Atjaunināt tagad? (Ja neizmantojat, tiks veikts tikai parastu sistēmas atjauninājums.)"
+zswapmsg="ZSWAP ir tagad iespējots. Jums jārada swap fails vai nodalījums."
+msgostreepending="Sistēmas atjauninājums gaida. Lūdzu pārstartējiet savu sistēmu un pārstartējiet šo skriptu, lai pabeigtuo instalāciju."

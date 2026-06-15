@@ -1,0 +1,140 @@
+msg006="Instalador"
+msg008="Instalación completada. Puede ajustar la configuración con la aplicación Configuración de Firewall."
+msg018="Operaciones completadas."
+msg022="Reinicie para aplicar los cambios."
+msg024="Repositorio habilitado exitosamente."
+msg031="Su sistema de archivos raíz no es BTRFS."
+msg034="RECORDATORIO: necesitará una llave de licencia o dongle para usar la versión Studio, que debe comprarse a Blackmagic Design."
+msg035="Esto requiere haber instalado el repositorio Chaotic-AUR previamente. ¿Continuar?"
+msg036="Instalación completa. Reinicie para que los cambios surtan efecto."
+msg040="No se encontró GPU Radeon en su sistema."
+msg043="Su sistema ya tiene deshabilitada la Mitigación de Split Lock."
+msg070="Cancelar"
+msg073="Sistema Operativo Inválido. Esto solo debe ejecutarse en openSUSE."
+msg077="Su sistema operativo no es compatible."
+msg135="Las instrucciones para el uso de Pyenv se abrirán en su navegador web."
+msg136="Las instrucciones para el uso de NVM se abrirán en su navegador web."
+msg146="Algunos módulos adicionales podrían ser necesarios para su hardware. Se abrirá una página web con instrucciones."
+msg174="Toolbox es un AppImage y requiere FUSE para funcionar. ¿Continuar con la instalación?"
+msg175="Operación cancelada por el usuario."
+msg208="Esto habilitará preload, un demonio que carga los binarios y bibliotecas más usados en RAM para acelerar su inicio. NO SE RECOMIENDA usarlo en sistemas con menos de 12GB de RAM. ¿Continuar?"
+msg209="Subsistema Linux para Windows (LSW)"
+msg210="Lo que PUEDE hacer:"
+msg211="- Ejecutar aplicaciones comunes de Windows"
+msg212="- Ejecutar la suite Adobe CC"
+msg213="- Ejecutar Microsoft Office"
+msg214="- Montar un entorno Windows virtualizado"
+msg215="Lo que NO PUEDE hacer:"
+msg216="- Ejecutar cualquier juego"
+msg217="¿Continuar?"
+msg219="Se requiere una sesión Wayland, y parece que está en X11. La instalación de Waydroid será omitida."
+msg220="El sistema de archivos no es btrfs, omitiendo..."
+msg228="La precarga requiere tener un mínimo de 16GB de RAM."
+msg229="Seleccione su dispositivo:"
+msg231="DaVinciBox (recomendado)"
+msg232="Nativo"
+msg234="Sistema ya optimizado."
+msg251="Para usar LSFG-VK, necesitará Lossless Scaling, un software propietario que se compra por separado en Steam."
+msg253="PhotoGIMP es un parche para hacer que GIMP se vea más como Photoshop para aquellos que migran desde él o que les gusta su interfaz. ¿Desea instalarlo?"
+msg254="Una ventana con GIMP se abrirá por unos segundos, ya que PhotoGIMP requiere haberlo iniciado una vez para funcionar. Se cerrará automáticamente después y continuará el parche. ¡NO interactúe con esa ventana mientras tanto!"
+msg255="Debe instalar GIMP primero para usar PhotoGIMP. Puede hacerlo desde el menú Productividad."
+# zenity stuff starts here
+msg276="Entendido."
+msg277="Seleccione versiones para instalar"
+msg281="Nada que hacer."
+msg282="La documentación para el uso de Mise se abrirá en su navegador ahora."
+msg283="¿Desea instalar las capacidades de traducción ARM ahora?"
+msg284="Las instrucciones para obtener la certificación de Google Play, necesaria para usar Play Store, se abrirán en su navegador ahora."
+msg268="Reinicie y siga las instrucciones en pantalla para importar la nueva clave (MOK) en el Secure Boot de su máquina."
+msg256="Para GPUs GCN (RX4xx/5xx) e integradas"
+msg285="LucidGlyph ya está instalado. ¿Desea eliminarlo de su sistema?"
+msg286="Optimizador de Energía no es compatible con CachyOS, que tiene su propia implementación de perfiles de energía. Omitiendo.."
+msg287="La documentación para el uso de esta característica se abrirá en su navegador ahora."
+msg288="Ya tiene $LT_PROGRAM instalado. ¿Desea eliminarlo?"
+msg289="Operaciones completadas. Ahora puede usar 'realm' para unirse al dominio Active Directory, o realizar más configuraciones."
+msg290="Para GPUs RDNA y más nuevas"
+msg291="Starship requiere una fuente Nerd instalada y habilitada en su terminal para funcionar correctamente. Para instalar una, puede ir a 'Utilities' -> 'Nerd Fonts'."
+msg292="Debe instalar Docker primero en sistemas ostree. Puede encontrarlo en la sección de Desarrolladores."
+finishmsg="$msg018"
+rebootmsg="$msg036"
+cancelmsg="$msg070"
+incompatmsg="$msg077"
+notdomsg="$msg281"
+abortmsg="$msg175"
+rmmsg="$msg288"
+msg293="/dev/kvm no encontrado. Debe habilitar AMD SVM o Intel VT-x/VT-d en la BIOS antes de instalar LSW."
+msg294="Los paquetes instalados desde el AUR pueden no ser seguros. ¡Úselos con precaución!"
+msg295="No hay beneficios tangibles usando gamemode en sistemas con CPU ondemand scaling ya aplicado. ¿Proceder de todos modos?"
+msg296="Instalar DAMX Suite (completo)"
+msg297="Instalar DAMX Suite (sin controladores)"
+msg298="Desinstalar DAMX Suite"
+msg299="Reinstalar/actualizar DAMX Suite (recomendado para actualizaciones)"
+msg300="Verificar estado del servicio"
+msg301="Ahora puede habilitar Secure Boot."
+msg302="El modo de configuración no está habilitado. Por favor, habilite el modo de configuración en su configuración UEFI e inténtelo de nuevo."
+msg303="Secure Boot ya está habilitado. No se necesita ninguna acción."
+msg304="Habilitar Secure Boot a través de 'sbctl', el método empleado por esta aplicación, puede inutilizar dispositivos más antiguos. Verifique si hay informes de problemas usando esta herramienta con su modelo de placa base antes de continuar."
+msg305="Esta instalación requiere tener paru, un asistente de AUR, disponible. ¿Desea instalarlo ahora?"
+nocl="OpenCL no detectado. Instale ROCm, RustiCL o Intel's Compute Runtime desde el menú Drivers según su modelo de GPU."
+
+gdrive_guide_text="1. ACCEDA A LA CONSOLA DE GOOGLE CLOUD:
+   → Vaya a console.cloud.google.com e inicie sesión con su cuenta de Google
+
+2. CREE UN NUEVO PROYECTO:
+   → En la esquina superior izquierda, haga clic en el menú desplegable del proyecto y seleccione \"Nuevo proyecto\"
+   → Asígnele un nombre (por ejemplo, \"RcloneDrive\") y haga clic en \"Crear\"
+   → Espere y aségurese de que está seleccionado
+
+3. HABILITE LA API DE GOOGLE DRIVE:
+   → En la barra lateral izquierda, vaya a \"APIs y servicios\" > \"Biblioteca\"
+   → Busque \"API de Google Drive\" y haga clic en ella
+   → Haga clic en el botón azul \"Habilitar\"
+
+4. CONFIGURE LA PANTALLA DE CONSENTIMIENTO DE OAUTH:
+   → En el menú izquierdo, vaya a \"APIs y servicios\" > \"Pantalla de consentimiento de OAuth\"
+   → Elija Tipo de usuario: \"Externo\" (para @gmail.com) o \"Interno\" (para Workspace)
+   → Rellene los campos requeridos:
+     • Nombre de la aplicación: \"RcloneApp\" (o su preferencia)
+     • Correo electrónico de soporte del usuario: Su correo electrónico
+     • Contacto del desarrollador: Su correo electrónico
+   → Haga clic en \"Guardar y continuar\" (omita la pantalla de Alcances, solo haga clic de nuevo)
+   → En la pantalla \"Usuarios de prueba\": Haga clic en \"+ Agregar usuarios\" y agregue su correo electrónico de Google Drive
+   → Haga clic en \"Guardar y continuar\"
+
+5. CREE CREDENCIALES:
+   → En el menú izquierdo, haga clic en \"Credenciales\"
+   → Haga clic en \"+ Crear credenciales\" y seleccione \"ID de cliente de OAuth\"
+   → Seleccione \"Aplicación de escritorio\" como tipo de aplicación
+   → Asígnele un nombre y haga clic en \"Crear\"
+
+6. GUARDE LAS CLAVES:
+   → Una ventana le mostrará su \"ID de cliente\" y \"Secreto de cliente\"
+   → ¡Tenga estas listas para el siguiente paso!
+
+Una vez que haya completado estos pasos, haga clic en Aceptar para continuar."
+
+odrive_guide_text="
+INSTRUCCIONES PARA ONEDRIVE PERSONAL
+
+1. Registre un nombre de aplicación para CLIENT ID
+   → Abra https://portal.azure.com/?quickstart=true#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview y luego en el menú Agregar haga clic en Registrar una aplicación.
+      • Si no ha creado una cuenta de Azure, se le pedirá que lo haga. Esto es gratuito, pero debe proporcionar un número de teléfono, dirección y tarjeta de crédito para la verificación de identidad.
+
+   → Ingrese un nombre para su 'aplicación', seleccione el tipo de cuenta Cuentas en cualquier directorio organizacional (Cualquier directorio de Azure AD - Multiinquilino) y cuentas personales de Microsoft (por ejemplo, Skype, Xbox)
+   → Seleccione Web en Redirect URI, luego escriba (no copie ni pegue) http://localhost:53682/ y haga clic en Registrar. Copie y conserve el ID de aplicación (cliente) bajo el nombre de la aplicación.
+
+2. Obtenga el SECRETO de la cuenta
+   → En Administrar, seleccione Certificados y secretos, haga clic en Nuevo secreto de cliente. Ingrese una descripción (puede ser cualquier cosa) y establezca Expira en 24 meses.
+   → Copie y conserve este valor secreto (no podrá ver este valor más adelante).
+
+3. Preparativos finales
+   → En Administrar, seleccione Permisos de API, haga clic en Agregar un permiso y seleccione Microsoft Graph, luego seleccione Permisos delegados.
+   → Busque y seleccione los siguientes permisos: Files.Read, Files.ReadWrite, Files.Read.All, Files.ReadWrite.All, offline_access, User.Read y Sites.Read.All. Una vez seleccionados, haga clic en Agregar permisos en la parte inferior.
+
+Una vez que haya completado estos pasos, haga clic en Aceptar para continuar"
+sysup_starting="-------- ACTUALIZACIÓN COMPLETA DEL SISTEMA INICIADA --------"
+sysup_completed="Limpieza y actualización completadas."
+sysup_rebootreq="Limpieza y actualización completadas. Se requiere un reinicio para que la actualización surta efecto."
+sysup_available="Hay disponible una actualización de versión. ¿Actualizar ahora? (Si no elige, solo se realizará una actualización del sistema normal.)"
+zswapmsg="ZSWAP está ahora habilitado. Debes crear un archivo o partición de intercambio."
+msgostreepending="Una actualización del sistema está pendiente. Por favor, reinicia tu sistema y ejecuta este script nuevamente para completar la instalación."
